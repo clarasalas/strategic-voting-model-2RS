@@ -77,3 +77,34 @@ def coordination(scenario, votes):
     out["moved"] = 100 * (votes != scenario.favourite).mean()
     out["surplus"] = 100 * surplus / len(votes)
     return out
+
+
+GIVEN_UP = ("second_won", "favourite_lost", "no_difference")
+
+
+def given_up(scenario, votes):
+    """Voters who moved away from a favourite who would have qualified with them, in points.
+
+    `judge` cannot credit leaving: a leaver's favourite is expected to qualify anyway, and the aim is
+    a second acceptable finalist. So here the group is everyone who left the same favourite f. Send
+    them all back to f; if f then qualifies, they gave up a finalist, and the move
+      second_won      kept f in the runoff and raised the number of finalists they accept
+      favourite_lost  cost f its place
+      no_difference   the rest
+    It also counts deserters who left a favourite who would have made it had they all stayed.
+    """
+    f, acceptable, k = scenario.favourite, scenario.acceptable, scenario.n_candidates
+    pair_of = lambda v: list(runoff_pair(np.bincount(v, minlength=k)))
+    now = pair_of(votes)
+    moved, total = votes != f, np.zeros(3)
+    for j in np.unique(f[moved]):
+        group = moved & (f == j)
+        back = pair_of(np.where(group, j, votes))
+        if j not in back:
+            continue
+        if j not in now:
+            total[1] += group.sum()
+            continue
+        more = acceptable[group][:, now].sum(axis=1) > acceptable[group][:, back].sum(axis=1)
+        total += [more.sum(), 0, (~more).sum()]
+    return dict(zip(GIVEN_UP, total * (100 / len(votes))))

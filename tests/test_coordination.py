@@ -1,7 +1,7 @@
 """Hand-counted elections for the coordination measures."""
 import numpy as np
 
-from runoff.coordination import GROUPS, coordination, judge
+from runoff.coordination import GROUPS, coordination, given_up, judge
 from runoff.perception import Margin
 from runoff.scenarios import draw_scenarios
 from runoff.simulate import settle
@@ -63,3 +63,30 @@ def test_shares_add_up():
             movers = c["hit"] + c["backfire"] + c["false_alarm_met"] + c["false_alarm_lost"]
             assert abs(movers - c["moved"]) < 1e-6
             assert -1e-9 <= c["surplus"] <= c["moved"] + 1e-9
+
+
+class Tiny:
+    """Just enough of a scenario for given_up."""
+    def __init__(self, *blocs, k=4):
+        n = [b[0] for b in blocs]
+        self.n_candidates = k
+        self.favourite = np.repeat([b[1] for b in blocs], n)
+        self.votes = np.repeat([b[2] for b in blocs], n)
+        self.acceptable = np.repeat([[j in b[3] for j in range(k)] for b in blocs], n, axis=0)
+
+
+def test_leaving_wins_a_second_finalist():
+    # Ten supporters of 0 (50 -> 40) lift 2 from 20 to 30, past 1 (25); 0 still qualifies.
+    s = Tiny((40, 0, 0, {0}), (10, 0, 2, {0, 2}), (25, 1, 1, {1}), (20, 2, 2, {2}), (5, 3, 3, {3}))
+    assert given_up(s, s.votes) == dict(second_won=10, favourite_lost=0, no_difference=0)
+
+
+def test_leaving_costs_the_favourite():
+    # 0 falls from 35 to 25, behind 1 (30) and 2 (20 + 10).
+    s = Tiny((25, 0, 0, {0}), (10, 0, 2, {0, 2}), (30, 1, 1, {1}), (20, 2, 2, {2}), (15, 3, 3, {3}))
+    assert given_up(s, s.votes) == dict(second_won=0, favourite_lost=10, no_difference=0)
+
+
+def test_leaving_for_nothing_and_leaving_a_loser():
+    s = Tiny((40, 0, 0, {0}), (5, 0, 2, {0, 2}), (30, 1, 1, {1}), (15, 2, 2, {2}), (10, 3, 2, {2, 3}))
+    assert given_up(s, s.votes) == dict(second_won=0, favourite_lost=0, no_difference=5)

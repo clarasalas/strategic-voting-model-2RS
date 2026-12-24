@@ -1,0 +1,1 @@
+# strategic-voting-model-2RS

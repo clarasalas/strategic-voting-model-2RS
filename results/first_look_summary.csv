@@ -1,0 +1,385 @@
+poll,rule,reading,case,flip,away,hhi_change
+exact,desertion,rank m=2,A,0.0,0.3385,0.2222
+exact,desertion,rank m=2,B,0.0,0.3488,0.2172
+exact,desertion,rank m=2,C,0.0,0.3982,0.2353
+exact,desertion,rank m=2,D,0.0045,0.3862,0.2254
+exact,desertion,rank m=3,A,0.315,0.309,0.1545
+exact,desertion,rank m=3,B,0.535,0.304,0.1557
+exact,desertion,rank m=3,C,0.555,0.3451,0.173
+exact,desertion,rank m=3,D,0.545,0.3742,0.175
+exact,desertion,margin 2,A,0.0,0.0,0.0
+exact,desertion,margin 2,B,0.3012,0.0443,0.0143
+exact,desertion,margin 2,C,0.3345,0.0551,0.0181
+exact,desertion,margin 2,D,0.321,0.0556,0.0138
+exact,desertion,margin 3,A,0.0,0.0,0.0
+exact,desertion,margin 3,B,0.4205,0.0758,0.026
+exact,desertion,margin 3,C,0.4718,0.102,0.0358
+exact,desertion,margin 3,D,0.4952,0.1228,0.0339
+exact,desertion,margin 4,A,0.005,0.0012,0.0005
+exact,desertion,margin 4,B,0.5265,0.1133,0.0407
+exact,desertion,margin 4,C,0.5672,0.1487,0.0548
+exact,desertion,margin 4,D,0.6285,0.1862,0.0542
+exact,desertion,margin 6,A,0.1725,0.0544,0.0195
+exact,desertion,margin 6,B,0.5845,0.1629,0.0606
+exact,desertion,margin 6,C,0.569,0.198,0.0762
+exact,desertion,margin 6,D,0.6732,0.2313,0.0706
+exact,desertion,margin 8,A,0.2945,0.1135,0.0414
+exact,desertion,margin 8,B,0.6055,0.1999,0.0739
+exact,desertion,margin 8,C,0.5785,0.2311,0.0907
+exact,desertion,margin 8,D,0.568,0.1922,0.0584
+exact,desertion,probability 2,A,0.0,0.0,0.0
+exact,desertion,probability 2,B,0.294,0.049,0.0167
+exact,desertion,probability 2,C,0.3492,0.0671,0.0234
+exact,desertion,probability 2,D,0.3125,0.0571,0.0151
+exact,desertion,probability 3,A,0.0,0.0,0.0
+exact,desertion,probability 3,B,0.4278,0.0836,0.0297
+exact,desertion,probability 3,C,0.491,0.124,0.0457
+exact,desertion,probability 3,D,0.4758,0.1335,0.0391
+exact,desertion,probability 4,A,0.01,0.0039,0.0014
+exact,desertion,probability 4,B,0.5345,0.1237,0.0456
+exact,desertion,probability 4,C,0.5772,0.1747,0.067
+exact,desertion,probability 4,D,0.6008,0.1996,0.0622
+exact,desertion,probability 6,A,0.1855,0.061,0.0221
+exact,desertion,probability 6,B,0.5532,0.1646,0.0633
+exact,desertion,probability 6,C,0.5742,0.2123,0.084
+exact,desertion,probability 6,D,0.6485,0.2609,0.0831
+exact,desertion,probability 8,A,0.306,0.1287,0.0479
+exact,desertion,probability 8,B,0.5778,0.1942,0.076
+exact,desertion,probability 8,C,0.563,0.2377,0.0951
+exact,desertion,probability 8,D,0.6508,0.2672,0.085
+exact,rechecking,rank m=2,A,0.0,0.3385,0.2222
+exact,rechecking,rank m=2,B,0.0,0.3488,0.2172
+exact,rechecking,rank m=2,C,0.0,0.3982,0.2353
+exact,rechecking,rank m=2,D,0.0045,0.3862,0.2254
+exact,rechecking,rank m=3,A,0.315,0.309,0.1545
+exact,rechecking,rank m=3,B,0.535,0.304,0.1557
+exact,rechecking,rank m=3,C,0.555,0.3451,0.173
+exact,rechecking,rank m=3,D,0.545,0.3742,0.175
+exact,rechecking,margin 2,A,0.0,0.0,0.0
+exact,rechecking,margin 2,B,0.2945,0.0468,0.016
+exact,rechecking,margin 2,C,0.327,0.0568,0.0198
+exact,rechecking,margin 2,D,0.329,0.0603,0.0162
+exact,rechecking,margin 3,A,0.0,0.0,0.0
+exact,rechecking,margin 3,B,0.4105,0.0783,0.0279
+exact,rechecking,margin 3,C,0.4662,0.1045,0.0383
+exact,rechecking,margin 3,D,0.5048,0.134,0.0391
+exact,rechecking,margin 4,A,0.005,0.0011,0.0005
+exact,rechecking,margin 4,B,0.5138,0.1141,0.0419
+exact,rechecking,margin 4,C,0.5735,0.1506,0.0574
+exact,rechecking,margin 4,D,0.629,0.1963,0.0592
+exact,rechecking,margin 6,A,0.167,0.0553,0.0203
+exact,rechecking,margin 6,B,0.5835,0.1633,0.0616
+exact,rechecking,margin 6,C,0.576,0.1967,0.0772
+exact,rechecking,margin 6,D,0.6718,0.2341,0.0722
+exact,rechecking,margin 8,A,0.2898,0.1142,0.042
+exact,rechecking,margin 8,B,0.6032,0.1997,0.0743
+exact,rechecking,margin 8,C,0.5802,0.2308,0.0916
+exact,rechecking,margin 8,D,0.565,0.1926,0.0587
+exact,rechecking,probability 2,A,0.0,0.0,0.0
+exact,rechecking,probability 2,B,0.2775,0.0539,0.0192
+exact,rechecking,probability 2,C,0.326,0.0717,0.0263
+exact,rechecking,probability 2,D,0.3127,0.0607,0.0171
+exact,rechecking,probability 3,A,0.0,0.0,0.0
+exact,rechecking,probability 3,B,0.4052,0.0885,0.0324
+exact,rechecking,probability 3,C,0.4758,0.1275,0.0484
+exact,rechecking,probability 3,D,0.4755,0.1403,0.0431
+exact,rechecking,probability 4,A,0.0102,0.0032,0.0012
+exact,rechecking,probability 4,B,0.5065,0.1287,0.0484
+exact,rechecking,probability 4,C,0.5822,0.1762,0.0689
+exact,rechecking,probability 4,D,0.593,0.2049,0.0657
+exact,rechecking,probability 6,A,0.1838,0.0608,0.0225
+exact,rechecking,probability 6,B,0.544,0.1662,0.0647
+exact,rechecking,probability 6,C,0.5893,0.2079,0.0835
+exact,rechecking,probability 6,D,0.6475,0.2606,0.0838
+exact,rechecking,probability 8,A,0.3022,0.1276,0.048
+exact,rechecking,probability 8,B,0.576,0.1941,0.0766
+exact,rechecking,probability 8,C,0.5695,0.2331,0.0943
+exact,rechecking,probability 8,D,0.6438,0.2658,0.0847
+exact,"leaving, all",rank m=2,A,0.0,0.3385,0.2222
+exact,"leaving, all",rank m=2,B,0.0,0.3488,0.2172
+exact,"leaving, all",rank m=2,C,0.0,0.3982,0.2353
+exact,"leaving, all",rank m=2,D,0.0045,0.3862,0.2254
+exact,"leaving, all",rank m=3,A,0.315,0.309,0.1545
+exact,"leaving, all",rank m=3,B,0.535,0.304,0.1557
+exact,"leaving, all",rank m=3,C,0.555,0.3451,0.173
+exact,"leaving, all",rank m=3,D,0.545,0.3742,0.175
+exact,"leaving, all",margin 2,A,0.622,0.3919,0.0049
+exact,"leaving, all",margin 2,B,0.6692,0.3949,0.0245
+exact,"leaving, all",margin 2,C,0.677,0.3873,0.0489
+exact,"leaving, all",margin 2,D,0.71,0.4269,0.0372
+exact,"leaving, all",margin 3,A,0.5992,0.3851,0.0131
+exact,"leaving, all",margin 3,B,0.6647,0.388,0.0332
+exact,"leaving, all",margin 3,C,0.6575,0.3829,0.0592
+exact,"leaving, all",margin 3,D,0.7075,0.4234,0.049
+exact,"leaving, all",margin 4,A,0.5903,0.377,0.021
+exact,"leaving, all",margin 4,B,0.661,0.3819,0.0401
+exact,"leaving, all",margin 4,C,0.6488,0.3777,0.068
+exact,"leaving, all",margin 4,D,0.702,0.4089,0.0561
+exact,"leaving, all",margin 6,A,0.5612,0.3628,0.0367
+exact,"leaving, all",margin 6,B,0.6885,0.3668,0.0537
+exact,"leaving, all",margin 6,C,0.631,0.362,0.0841
+exact,"leaving, all",margin 6,D,0.6972,0.3463,0.0536
+exact,"leaving, all",margin 8,A,0.5232,0.3381,0.0466
+exact,"leaving, all",margin 8,B,0.632,0.3237,0.059
+exact,"leaving, all",margin 8,C,0.6422,0.3222,0.0923
+exact,"leaving, all",margin 8,D,0.5785,0.2573,0.0372
+exact,"leaving, all",probability 2,A,0.6218,0.3991,0.005
+exact,"leaving, all",probability 2,B,0.6715,0.4005,0.0248
+exact,"leaving, all",probability 2,C,0.6772,0.3951,0.0486
+exact,"leaving, all",probability 2,D,0.6928,0.4304,0.0352
+exact,"leaving, all",probability 3,A,0.5928,0.3922,0.013
+exact,"leaving, all",probability 3,B,0.6708,0.3946,0.0326
+exact,"leaving, all",probability 3,C,0.6585,0.389,0.0586
+exact,"leaving, all",probability 3,D,0.7083,0.4318,0.0486
+exact,"leaving, all",probability 4,A,0.5738,0.385,0.0201
+exact,"leaving, all",probability 4,B,0.6745,0.3878,0.0403
+exact,"leaving, all",probability 4,C,0.6567,0.3838,0.0676
+exact,"leaving, all",probability 4,D,0.7002,0.4249,0.0571
+exact,"leaving, all",probability 6,A,0.5672,0.3783,0.0348
+exact,"leaving, all",probability 6,B,0.6657,0.3777,0.0511
+exact,"leaving, all",probability 6,C,0.6582,0.373,0.0805
+exact,"leaving, all",probability 6,D,0.663,0.3903,0.064
+exact,"leaving, all",probability 8,A,0.5512,0.3653,0.0482
+exact,"leaving, all",probability 8,B,0.6665,0.3635,0.062
+exact,"leaving, all",probability 8,C,0.6295,0.3533,0.0925
+exact,"leaving, all",probability 8,D,0.6528,0.3366,0.0608
+exact,"leaving, 1 in 5",rank m=2,A,0.0,0.3385,0.2222
+exact,"leaving, 1 in 5",rank m=2,B,0.0,0.3488,0.2172
+exact,"leaving, 1 in 5",rank m=2,C,0.0,0.3982,0.2353
+exact,"leaving, 1 in 5",rank m=2,D,0.0045,0.3862,0.2254
+exact,"leaving, 1 in 5",rank m=3,A,0.315,0.309,0.1545
+exact,"leaving, 1 in 5",rank m=3,B,0.535,0.304,0.1557
+exact,"leaving, 1 in 5",rank m=3,C,0.555,0.3451,0.173
+exact,"leaving, 1 in 5",rank m=3,D,0.545,0.3742,0.175
+exact,"leaving, 1 in 5",margin 2,A,0.0922,0.1129,-0.028
+exact,"leaving, 1 in 5",margin 2,B,0.4508,0.1822,0.0093
+exact,"leaving, 1 in 5",margin 2,C,0.5058,0.2068,0.0402
+exact,"leaving, 1 in 5",margin 2,D,0.5558,0.215,0.0186
+exact,"leaving, 1 in 5",margin 3,A,0.163,0.1297,-0.0207
+exact,"leaving, 1 in 5",margin 3,B,0.504,0.201,0.0213
+exact,"leaving, 1 in 5",margin 3,C,0.5722,0.2252,0.0531
+exact,"leaving, 1 in 5",margin 3,D,0.5863,0.2544,0.0372
+exact,"leaving, 1 in 5",margin 4,A,0.2198,0.1499,-0.0109
+exact,"leaving, 1 in 5",margin 4,B,0.5205,0.2149,0.0314
+exact,"leaving, 1 in 5",margin 4,C,0.5758,0.2385,0.0636
+exact,"leaving, 1 in 5",margin 4,D,0.6385,0.2819,0.0516
+exact,"leaving, 1 in 5",margin 6,A,0.3035,0.1905,0.0133
+exact,"leaving, 1 in 5",margin 6,B,0.5905,0.2402,0.0488
+exact,"leaving, 1 in 5",margin 6,C,0.585,0.2581,0.0801
+exact,"leaving, 1 in 5",margin 6,D,0.668,0.281,0.058
+exact,"leaving, 1 in 5",margin 8,A,0.3575,0.2191,0.0345
+exact,"leaving, 1 in 5",margin 8,B,0.5923,0.251,0.061
+exact,"leaving, 1 in 5",margin 8,C,0.5878,0.2641,0.0918
+exact,"leaving, 1 in 5",margin 8,D,0.5805,0.2198,0.0431
+exact,"leaving, 1 in 5",probability 2,A,0.0792,0.1109,-0.0285
+exact,"leaving, 1 in 5",probability 2,B,0.4462,0.188,0.0128
+exact,"leaving, 1 in 5",probability 2,C,0.5342,0.2175,0.0454
+exact,"leaving, 1 in 5",probability 2,D,0.4945,0.2024,0.0158
+exact,"leaving, 1 in 5",probability 3,A,0.1375,0.1249,-0.0219
+exact,"leaving, 1 in 5",probability 3,B,0.5048,0.2081,0.0251
+exact,"leaving, 1 in 5",probability 3,C,0.576,0.2368,0.0594
+exact,"leaving, 1 in 5",probability 3,D,0.5488,0.2467,0.0358
+exact,"leaving, 1 in 5",probability 4,A,0.1625,0.1389,-0.0139
+exact,"leaving, 1 in 5",probability 4,B,0.5118,0.2217,0.0347
+exact,"leaving, 1 in 5",probability 4,C,0.5835,0.2485,0.0687
+exact,"leaving, 1 in 5",probability 4,D,0.6,0.2834,0.0539
+exact,"leaving, 1 in 5",probability 6,A,0.2455,0.1777,0.0084
+exact,"leaving, 1 in 5",probability 6,B,0.5435,0.2434,0.0507
+exact,"leaving, 1 in 5",probability 6,C,0.5952,0.2625,0.0814
+exact,"leaving, 1 in 5",probability 6,D,0.6425,0.313,0.0705
+exact,"leaving, 1 in 5",probability 8,A,0.3258,0.2158,0.0322
+exact,"leaving, 1 in 5",probability 8,B,0.5715,0.2601,0.064
+exact,"leaving, 1 in 5",probability 8,C,0.5818,0.2735,0.0931
+exact,"leaving, 1 in 5",probability 8,D,0.6495,0.2992,0.07
+noisy,desertion,rank m=2,A,0.0008,0.3387,0.2223
+noisy,desertion,rank m=2,B,0.212,0.3614,0.2222
+noisy,desertion,rank m=2,C,0.2482,0.4176,0.243
+noisy,desertion,rank m=2,D,0.2472,0.411,0.2371
+noisy,desertion,rank m=3,A,0.3278,0.3119,0.1556
+noisy,desertion,rank m=3,B,0.5352,0.3041,0.1557
+noisy,desertion,rank m=3,C,0.555,0.3451,0.173
+noisy,desertion,rank m=3,D,0.548,0.3787,0.1752
+noisy,desertion,margin 2,A,0.0695,0.0161,0.0046
+noisy,desertion,margin 2,B,0.4642,0.0921,0.0298
+noisy,desertion,margin 2,C,0.559,0.1351,0.0468
+noisy,desertion,margin 2,D,0.517,0.1259,0.0321
+noisy,desertion,margin 3,A,0.1375,0.0342,0.0104
+noisy,desertion,margin 3,B,0.5038,0.1169,0.0404
+noisy,desertion,margin 3,C,0.588,0.1661,0.0608
+noisy,desertion,margin 3,D,0.5695,0.1677,0.0468
+noisy,desertion,margin 4,A,0.1902,0.0559,0.018
+noisy,desertion,margin 4,B,0.5345,0.1408,0.0509
+noisy,desertion,margin 4,C,0.588,0.1899,0.0721
+noisy,desertion,margin 4,D,0.6102,0.2058,0.061
+noisy,desertion,margin 6,A,0.2882,0.1063,0.0367
+noisy,desertion,margin 6,B,0.5755,0.182,0.0691
+noisy,desertion,margin 6,C,0.5855,0.2292,0.0911
+noisy,desertion,margin 6,D,0.6667,0.254,0.0789
+noisy,desertion,margin 8,A,0.3495,0.152,0.0551
+noisy,desertion,margin 8,B,0.6052,0.2158,0.0825
+noisy,desertion,margin 8,C,0.5822,0.2573,0.1038
+noisy,desertion,margin 8,D,0.6552,0.2368,0.073
+noisy,desertion,probability 2,A,0.067,0.0158,0.0045
+noisy,desertion,probability 2,B,0.4605,0.0913,0.0294
+noisy,desertion,probability 2,C,0.5655,0.1352,0.0469
+noisy,desertion,probability 2,D,0.5045,0.1208,0.0307
+noisy,desertion,probability 3,A,0.135,0.0338,0.0104
+noisy,desertion,probability 3,B,0.5008,0.1168,0.0403
+noisy,desertion,probability 3,C,0.6012,0.1679,0.0616
+noisy,desertion,probability 3,D,0.5468,0.1611,0.0452
+noisy,desertion,probability 4,A,0.1882,0.0547,0.0177
+noisy,desertion,probability 4,B,0.5275,0.1405,0.0509
+noisy,desertion,probability 4,C,0.6065,0.1921,0.0732
+noisy,desertion,probability 4,D,0.5732,0.196,0.0586
+noisy,desertion,probability 6,A,0.284,0.1031,0.0361
+noisy,desertion,probability 6,B,0.5638,0.1784,0.0685
+noisy,desertion,probability 6,C,0.5873,0.2275,0.0908
+noisy,desertion,probability 6,D,0.6428,0.256,0.0818
+noisy,desertion,probability 8,A,0.3578,0.1515,0.0557
+noisy,desertion,probability 8,B,0.5855,0.208,0.082
+noisy,desertion,probability 8,C,0.5843,0.2546,0.1039
+noisy,desertion,probability 8,D,0.6642,0.2842,0.092
+noisy,rechecking,rank m=2,A,0.0008,0.3387,0.2223
+noisy,rechecking,rank m=2,B,0.2132,0.3611,0.2218
+noisy,rechecking,rank m=2,C,0.2472,0.417,0.2425
+noisy,rechecking,rank m=2,D,0.2475,0.4108,0.2367
+noisy,rechecking,rank m=3,A,0.3302,0.3116,0.1553
+noisy,rechecking,rank m=3,B,0.5352,0.3041,0.1557
+noisy,rechecking,rank m=3,C,0.555,0.3451,0.173
+noisy,rechecking,rank m=3,D,0.551,0.3783,0.1749
+noisy,rechecking,margin 2,A,0.0618,0.0141,0.004
+noisy,rechecking,margin 2,B,0.4488,0.0828,0.0266
+noisy,rechecking,margin 2,C,0.5382,0.1156,0.0398
+noisy,rechecking,margin 2,D,0.5195,0.1172,0.0298
+noisy,rechecking,margin 3,A,0.1325,0.031,0.0095
+noisy,rechecking,margin 3,B,0.484,0.1072,0.0368
+noisy,rechecking,margin 3,C,0.5798,0.145,0.0526
+noisy,rechecking,margin 3,D,0.5708,0.1599,0.0446
+noisy,rechecking,margin 4,A,0.1842,0.0512,0.0163
+noisy,rechecking,margin 4,B,0.5192,0.1299,0.0466
+noisy,rechecking,margin 4,C,0.5915,0.1683,0.0633
+noisy,rechecking,margin 4,D,0.6078,0.1961,0.0577
+noisy,rechecking,margin 6,A,0.2888,0.1008,0.0344
+noisy,rechecking,margin 6,B,0.5638,0.169,0.0633
+noisy,rechecking,margin 6,C,0.5948,0.2069,0.0811
+noisy,rechecking,margin 6,D,0.6665,0.2457,0.0757
+noisy,rechecking,margin 8,A,0.3455,0.1457,0.0522
+noisy,rechecking,margin 8,B,0.601,0.2038,0.0767
+noisy,rechecking,margin 8,C,0.5825,0.2395,0.0952
+noisy,rechecking,margin 8,D,0.652,0.2303,0.0706
+noisy,rechecking,probability 2,A,0.0592,0.0135,0.0039
+noisy,rechecking,probability 2,B,0.4358,0.0817,0.0261
+noisy,rechecking,probability 2,C,0.5432,0.1154,0.0397
+noisy,rechecking,probability 2,D,0.5038,0.1115,0.0285
+noisy,rechecking,probability 3,A,0.1265,0.0304,0.0094
+noisy,rechecking,probability 3,B,0.4695,0.107,0.0367
+noisy,rechecking,probability 3,C,0.5822,0.1472,0.0537
+noisy,rechecking,probability 3,D,0.5498,0.1521,0.0428
+noisy,rechecking,probability 4,A,0.1792,0.0499,0.0162
+noisy,rechecking,probability 4,B,0.5065,0.1295,0.0467
+noisy,rechecking,probability 4,C,0.597,0.172,0.0653
+noisy,rechecking,probability 4,D,0.5735,0.1872,0.0559
+noisy,rechecking,probability 6,A,0.2812,0.0958,0.0333
+noisy,rechecking,probability 6,B,0.5458,0.1656,0.0629
+noisy,rechecking,probability 6,C,0.597,0.2066,0.0818
+noisy,rechecking,probability 6,D,0.6348,0.2466,0.0783
+noisy,rechecking,probability 8,A,0.3565,0.1442,0.0527
+noisy,rechecking,probability 8,B,0.5748,0.1958,0.0763
+noisy,rechecking,probability 8,C,0.5928,0.2362,0.0954
+noisy,rechecking,probability 8,D,0.6637,0.2772,0.0893
+noisy,"leaving, all",rank m=2,A,0.0008,0.3387,0.2223
+noisy,"leaving, all",rank m=2,B,0.2132,0.3611,0.2218
+noisy,"leaving, all",rank m=2,C,0.2472,0.417,0.2425
+noisy,"leaving, all",rank m=2,D,0.2475,0.4108,0.2367
+noisy,"leaving, all",rank m=3,A,0.3302,0.3116,0.1553
+noisy,"leaving, all",rank m=3,B,0.5352,0.3041,0.1557
+noisy,"leaving, all",rank m=3,C,0.555,0.3451,0.173
+noisy,"leaving, all",rank m=3,D,0.551,0.3783,0.1749
+noisy,"leaving, all",margin 2,A,0.732,0.4136,-0.0173
+noisy,"leaving, all",margin 2,B,0.7562,0.4163,-0.0103
+noisy,"leaving, all",margin 2,C,0.739,0.4059,0.0076
+noisy,"leaving, all",margin 2,D,0.785,0.4308,0.0038
+noisy,"leaving, all",margin 3,A,0.6652,0.4024,-0.0012
+noisy,"leaving, all",margin 3,B,0.7068,0.4023,0.0108
+noisy,"leaving, all",margin 3,C,0.6875,0.3917,0.0325
+noisy,"leaving, all",margin 3,D,0.7315,0.4276,0.0257
+noisy,"leaving, all",margin 4,A,0.634,0.3895,0.0105
+noisy,"leaving, all",margin 4,B,0.6955,0.3896,0.0259
+noisy,"leaving, all",margin 4,C,0.6852,0.3812,0.05
+noisy,"leaving, all",margin 4,D,0.7258,0.418,0.0396
+noisy,"leaving, all",margin 6,A,0.5888,0.3712,0.0269
+noisy,"leaving, all",margin 6,B,0.6848,0.3734,0.0426
+noisy,"leaving, all",margin 6,C,0.6655,0.3668,0.0706
+noisy,"leaving, all",margin 6,D,0.7192,0.3805,0.0512
+noisy,"leaving, all",margin 8,A,0.554,0.3513,0.0389
+noisy,"leaving, all",margin 8,B,0.6728,0.3474,0.0534
+noisy,"leaving, all",margin 8,C,0.6488,0.3445,0.0848
+noisy,"leaving, all",margin 8,D,0.671,0.3078,0.0437
+noisy,"leaving, all",probability 2,A,0.7498,0.4248,-0.0191
+noisy,"leaving, all",probability 2,B,0.7675,0.4281,-0.0131
+noisy,"leaving, all",probability 2,C,0.7602,0.4195,0.0043
+noisy,"leaving, all",probability 2,D,0.8008,0.4407,0.0011
+noisy,"leaving, all",probability 3,A,0.676,0.417,-0.0031
+noisy,"leaving, all",probability 3,B,0.7088,0.4174,0.0067
+noisy,"leaving, all",probability 3,C,0.6922,0.4079,0.0272
+noisy,"leaving, all",probability 3,D,0.7298,0.4431,0.0221
+noisy,"leaving, all",probability 4,A,0.6328,0.4059,0.009
+noisy,"leaving, all",probability 4,B,0.6968,0.4027,0.022
+noisy,"leaving, all",probability 4,C,0.6795,0.3951,0.0457
+noisy,"leaving, all",probability 4,D,0.7135,0.4376,0.0384
+noisy,"leaving, all",probability 6,A,0.6165,0.3902,0.0255
+noisy,"leaving, all",probability 6,B,0.6788,0.386,0.04
+noisy,"leaving, all",probability 6,C,0.67,0.3786,0.0669
+noisy,"leaving, all",probability 6,D,0.7135,0.4161,0.0565
+noisy,"leaving, all",probability 8,A,0.5833,0.3771,0.0406
+noisy,"leaving, all",probability 8,B,0.6852,0.3715,0.053
+noisy,"leaving, all",probability 8,C,0.6492,0.3639,0.0825
+noisy,"leaving, all",probability 8,D,0.7002,0.3796,0.062
+noisy,"leaving, 1 in 5",rank m=2,A,0.0008,0.3387,0.2223
+noisy,"leaving, 1 in 5",rank m=2,B,0.2132,0.3611,0.2218
+noisy,"leaving, 1 in 5",rank m=2,C,0.2472,0.417,0.2425
+noisy,"leaving, 1 in 5",rank m=2,D,0.2475,0.4108,0.2367
+noisy,"leaving, 1 in 5",rank m=3,A,0.3302,0.3116,0.1553
+noisy,"leaving, 1 in 5",rank m=3,B,0.5352,0.3041,0.1557
+noisy,"leaving, 1 in 5",rank m=3,C,0.555,0.3451,0.173
+noisy,"leaving, 1 in 5",rank m=3,D,0.551,0.3783,0.1749
+noisy,"leaving, 1 in 5",margin 2,A,0.1705,0.1348,-0.0208
+noisy,"leaving, 1 in 5",margin 2,B,0.4475,0.1801,0.0045
+noisy,"leaving, 1 in 5",margin 2,C,0.5375,0.1982,0.0308
+noisy,"leaving, 1 in 5",margin 2,D,0.5458,0.212,0.0132
+noisy,"leaving, 1 in 5",margin 3,A,0.2308,0.1525,-0.0125
+noisy,"leaving, 1 in 5",margin 3,B,0.4908,0.1993,0.0173
+noisy,"leaving, 1 in 5",margin 3,C,0.57,0.2199,0.0464
+noisy,"leaving, 1 in 5",margin 3,D,0.5825,0.2449,0.0288
+noisy,"leaving, 1 in 5",margin 4,A,0.2912,0.1705,-0.0033
+noisy,"leaving, 1 in 5",margin 4,B,0.5238,0.2144,0.0279
+noisy,"leaving, 1 in 5",margin 4,C,0.5775,0.2342,0.0578
+noisy,"leaving, 1 in 5",margin 4,D,0.611,0.2712,0.0424
+noisy,"leaving, 1 in 5",margin 6,A,0.357,0.2055,0.0174
+noisy,"leaving, 1 in 5",margin 6,B,0.5682,0.2399,0.0461
+noisy,"leaving, 1 in 5",margin 6,C,0.593,0.256,0.0759
+noisy,"leaving, 1 in 5",margin 6,D,0.6702,0.2947,0.0594
+noisy,"leaving, 1 in 5",margin 8,A,0.3805,0.231,0.0363
+noisy,"leaving, 1 in 5",margin 8,B,0.6018,0.258,0.0607
+noisy,"leaving, 1 in 5",margin 8,C,0.5903,0.2718,0.0907
+noisy,"leaving, 1 in 5",margin 8,D,0.6607,0.2598,0.0536
+noisy,"leaving, 1 in 5",probability 2,A,0.164,0.1334,-0.0215
+noisy,"leaving, 1 in 5",probability 2,B,0.435,0.1799,0.0035
+noisy,"leaving, 1 in 5",probability 2,C,0.5508,0.1996,0.0299
+noisy,"leaving, 1 in 5",probability 2,D,0.544,0.2083,0.0115
+noisy,"leaving, 1 in 5",probability 3,A,0.2285,0.1512,-0.0132
+noisy,"leaving, 1 in 5",probability 3,B,0.4832,0.2003,0.0167
+noisy,"leaving, 1 in 5",probability 3,C,0.5718,0.2229,0.0461
+noisy,"leaving, 1 in 5",probability 3,D,0.5708,0.2404,0.0265
+noisy,"leaving, 1 in 5",probability 4,A,0.289,0.1693,-0.004
+noisy,"leaving, 1 in 5",probability 4,B,0.5045,0.2153,0.0274
+noisy,"leaving, 1 in 5",probability 4,C,0.581,0.2384,0.0582
+noisy,"leaving, 1 in 5",probability 4,D,0.592,0.2667,0.0404
+noisy,"leaving, 1 in 5",probability 6,A,0.3525,0.2007,0.0148
+noisy,"leaving, 1 in 5",probability 6,B,0.5432,0.239,0.0451
+noisy,"leaving, 1 in 5",probability 6,C,0.5965,0.258,0.0752
+noisy,"leaving, 1 in 5",probability 6,D,0.639,0.3066,0.0634
+noisy,"leaving, 1 in 5",probability 8,A,0.3882,0.2318,0.0356
+noisy,"leaving, 1 in 5",probability 8,B,0.5758,0.2585,0.0601
+noisy,"leaving, 1 in 5",probability 8,C,0.5982,0.2743,0.0897
+noisy,"leaving, 1 in 5",probability 8,D,0.667,0.3175,0.0736

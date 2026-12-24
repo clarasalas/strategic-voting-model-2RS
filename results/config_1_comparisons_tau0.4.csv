@@ -1,0 +1,121 @@
+schedule,comparison,group,pair_differs,hhi_gap,acceptable_gap,favourite_gap
+all at once,margin 2 ~ probability 2,A,0.0,0.0,0.0,0.0
+all at once,margin 2 ~ probability 2,B,0.0,0.0,0.0,0.0
+all at once,margin 2 ~ probability 2,C,20.0,0.023,0.44,3.795
+all at once,margin 2 ~ probability 2,D,0.0,0.01,0.0,1.44
+all at once,margin 2 ~ probability 2,E,0.0,0.0,0.0,0.0
+few at a time,margin 2 ~ probability 2,A,0.0,0.0,0.0,0.0
+few at a time,margin 2 ~ probability 2,B,0.0,0.006,0.0,1.375
+few at a time,margin 2 ~ probability 2,C,11.0,0.018,0.14,4.141
+few at a time,margin 2 ~ probability 2,D,0.0,0.005,0.0,1.391
+few at a time,margin 2 ~ probability 2,E,3.5,0.003,0.07,0.684
+all at once,rank 3 ~ margin 2,A,10.0,0.155,1.985,31.005
+all at once,rank 3 ~ margin 2,B,30.0,0.094,5.42,16.535
+all at once,rank 3 ~ margin 2,C,40.0,0.066,7.055,12.225
+all at once,rank 3 ~ margin 2,D,20.0,0.088,1.195,16.755
+all at once,rank 3 ~ margin 2,E,70.0,0.154,5.995,29.605
+few at a time,rank 3 ~ margin 2,A,10.0,0.155,1.985,31.005
+few at a time,rank 3 ~ margin 2,B,30.0,0.156,4.995,28.487
+few at a time,rank 3 ~ margin 2,C,31.5,0.14,4.967,25.909
+few at a time,rank 3 ~ margin 2,D,10.0,0.166,0.385,32.656
+few at a time,rank 3 ~ margin 2,E,83.0,0.178,7.87,34.713
+all at once,margin 3 ~ probability 3,A,0.0,0.0,0.0,0.0
+all at once,margin 3 ~ probability 3,B,0.0,0.0,0.0,0.0
+all at once,margin 3 ~ probability 3,C,0.0,0.002,0.0,0.32
+all at once,margin 3 ~ probability 3,D,0.0,0.017,0.0,1.985
+all at once,margin 3 ~ probability 3,E,0.0,0.0,0.0,0.0
+few at a time,margin 3 ~ probability 3,A,0.0,0.0,0.0,0.0
+few at a time,margin 3 ~ probability 3,B,0.0,0.001,0.0,0.178
+few at a time,margin 3 ~ probability 3,C,5.0,0.014,0.5,3.105
+few at a time,margin 3 ~ probability 3,D,2.5,0.006,0.201,1.492
+few at a time,margin 3 ~ probability 3,E,8.0,0.003,0.16,0.758
+all at once,rank 3 ~ margin 3,A,10.0,0.155,1.985,31.005
+all at once,rank 3 ~ margin 3,B,20.0,0.042,1.195,6.975
+all at once,rank 3 ~ margin 3,C,30.0,0.033,6.615,5.56
+all at once,rank 3 ~ margin 3,D,30.0,0.088,1.905,14.665
+all at once,rank 3 ~ margin 3,E,60.0,0.136,4.925,25.74
+few at a time,rank 3 ~ margin 3,A,10.0,0.155,1.985,31.005
+few at a time,rank 3 ~ margin 3,B,20.0,0.145,0.77,25.54
+few at a time,rank 3 ~ margin 3,C,13.0,0.112,3.79,19.168
+few at a time,rank 3 ~ margin 3,D,11.5,0.154,0.492,28.51
+few at a time,rank 3 ~ margin 3,E,70.0,0.169,6.74,32.081
+all at once,margin 4 ~ probability 4,A,0.0,0.0,0.0,0.0
+all at once,margin 4 ~ probability 4,B,0.0,0.0,0.0,0.0
+all at once,margin 4 ~ probability 4,C,0.0,0.0,0.0,0.0
+all at once,margin 4 ~ probability 4,D,20.0,0.019,1.915,4.13
+all at once,margin 4 ~ probability 4,E,10.0,0.022,0.43,3.64
+few at a time,margin 4 ~ probability 4,A,0.0,0.0,0.0,0.0
+few at a time,margin 4 ~ probability 4,B,0.0,0.005,0.0,1.14
+few at a time,margin 4 ~ probability 4,C,1.0,0.012,0.1,2.7
+few at a time,margin 4 ~ probability 4,D,19.0,0.029,1.255,7.848
+few at a time,margin 4 ~ probability 4,E,10.0,0.014,0.43,3.855
+all at once,rank 3 ~ margin 4,A,10.0,0.155,1.985,31.005
+all at once,rank 3 ~ margin 4,B,10.0,0.03,0.86,4.15
+all at once,rank 3 ~ margin 4,C,20.0,0.02,3.125,3.16
+all at once,rank 3 ~ margin 4,D,40.0,0.059,3.435,7.95
+all at once,rank 3 ~ margin 4,E,20.0,0.065,2.12,11.77
+few at a time,rank 3 ~ margin 4,A,10.0,0.155,1.985,31.005
+few at a time,rank 3 ~ margin 4,B,10.0,0.139,0.435,23.346
+few at a time,rank 3 ~ margin 4,C,0.0,0.092,0.0,14.861
+few at a time,rank 3 ~ margin 4,D,19.0,0.118,1.255,18.389
+few at a time,rank 3 ~ margin 4,E,30.0,0.143,3.935,24.511
+all at once,margin 6 ~ probability 6,A,0.0,0.0,0.0,0.0
+all at once,margin 6 ~ probability 6,B,20.0,0.034,3.31,3.865
+all at once,margin 6 ~ probability 6,C,10.0,0.003,2.125,0.0
+all at once,margin 6 ~ probability 6,D,20.0,0.021,1.475,3.84
+all at once,margin 6 ~ probability 6,E,20.0,0.012,0.935,1.365
+few at a time,margin 6 ~ probability 6,A,0.0,0.0,0.0,0.037
+few at a time,margin 6 ~ probability 6,B,10.0,0.01,1.745,2.999
+few at a time,margin 6 ~ probability 6,C,9.5,0.015,1.253,3.097
+few at a time,margin 6 ~ probability 6,D,14.0,0.008,0.605,2.595
+few at a time,margin 6 ~ probability 6,E,14.5,0.015,1.958,2.84
+all at once,rank 3 ~ margin 6,A,10.0,0.136,1.985,27.605
+all at once,rank 3 ~ margin 6,B,30.0,0.053,4.17,7.435
+all at once,rank 3 ~ margin 6,C,20.0,0.011,1.595,1.965
+all at once,rank 3 ~ margin 6,D,30.0,0.054,2.75,7.355
+all at once,rank 3 ~ margin 6,E,30.0,0.035,2.625,5.71
+few at a time,rank 3 ~ margin 6,A,10.0,0.154,1.985,30.316
+few at a time,rank 3 ~ margin 6,B,20.0,0.12,2.18,18.132
+few at a time,rank 3 ~ margin 6,C,10.0,0.084,0.595,12.994
+few at a time,rank 3 ~ margin 6,D,38.0,0.105,3.44,15.517
+few at a time,rank 3 ~ margin 6,E,27.5,0.123,2.922,19.018
+all at once,margin 8 ~ probability 8,A,10.0,0.021,0.135,4.305
+all at once,margin 8 ~ probability 8,B,10.0,0.035,1.565,3.98
+all at once,margin 8 ~ probability 8,C,20.0,0.021,2.545,2.625
+all at once,margin 8 ~ probability 8,D,40.0,0.024,2.995,5.04
+all at once,margin 8 ~ probability 8,E,50.0,0.044,5.545,6.365
+few at a time,margin 8 ~ probability 8,A,0.0,0.014,0.0,3.1
+few at a time,margin 8 ~ probability 8,B,19.0,0.017,1.511,4.286
+few at a time,margin 8 ~ probability 8,C,10.0,0.013,1.67,2.991
+few at a time,margin 8 ~ probability 8,D,15.5,0.006,0.796,2.565
+few at a time,margin 8 ~ probability 8,E,47.0,0.022,5.386,5.093
+all at once,rank 3 ~ margin 8,A,20.0,0.126,2.895,24.37
+all at once,rank 3 ~ margin 8,B,20.0,0.056,2.605,6.99
+all at once,rank 3 ~ margin 8,C,20.0,0.031,1.95,4.385
+all at once,rank 3 ~ margin 8,D,20.0,0.077,2.555,11.64
+all at once,rank 3 ~ margin 8,E,50.0,0.081,5.27,10.075
+few at a time,rank 3 ~ margin 8,A,20.0,0.148,2.895,28.665
+few at a time,rank 3 ~ margin 8,B,20.0,0.103,2.389,14.619
+few at a time,rank 3 ~ margin 8,C,10.0,0.072,1.075,10.772
+few at a time,rank 3 ~ margin 8,D,40.0,0.098,3.69,14.424
+few at a time,rank 3 ~ margin 8,E,47.0,0.108,5.111,13.441
+all at once,margin 2 ~ margin 8,A,10.0,0.03,0.91,6.635
+all at once,margin 2 ~ margin 8,B,30.0,0.109,6.305,18.655
+all at once,margin 2 ~ margin 8,C,60.0,0.092,9.005,15.48
+all at once,margin 2 ~ margin 8,D,40.0,0.065,3.75,12.445
+all at once,margin 2 ~ margin 8,E,70.0,0.113,6.915,24.57
+few at a time,margin 2 ~ margin 8,A,10.0,0.007,0.91,2.34
+few at a time,margin 2 ~ margin 8,B,40.0,0.057,7.384,16.464
+few at a time,margin 2 ~ margin 8,C,41.5,0.07,6.042,15.547
+few at a time,margin 2 ~ margin 8,D,50.0,0.068,4.075,18.493
+few at a time,margin 2 ~ margin 8,E,66.0,0.074,5.319,21.875
+all at once,rank 2 ~ rank 3,A,10.0,0.088,1.985,7.67
+all at once,rank 2 ~ rank 3,B,40.0,0.073,5.915,9.115
+all at once,rank 2 ~ rank 3,C,70.0,0.078,9.405,8.12
+all at once,rank 2 ~ rank 3,D,60.0,0.05,7.315,5.045
+all at once,rank 2 ~ rank 3,E,90.0,0.047,8.135,4.125
+few at a time,rank 2 ~ rank 3,A,10.0,0.088,1.985,7.67
+few at a time,rank 2 ~ rank 3,B,40.0,0.073,5.915,9.115
+few at a time,rank 2 ~ rank 3,C,70.0,0.078,9.405,8.12
+few at a time,rank 2 ~ rank 3,D,60.0,0.05,7.315,5.045
+few at a time,rank 2 ~ rank 3,E,90.0,0.047,8.135,4.125

@@ -1,0 +1,65 @@
+ending,p,measure,mean,lo,hi
+final step,0.0,second_out,0.0,0.0,0.0
+final step,0.0,leader_out,0.0,0.0,0.0
+final step,0.0,flip,0.0,0.0,0.0
+final step,0.0,gain,0.0,0.0,0.0
+final step,1.0,second_out,0.0,0.0,0.0
+final step,1.0,leader_out,0.0,0.0,0.0
+final step,1.0,flip,0.0,0.0,0.0
+final step,1.0,gain,0.0,0.0,0.0
+final step,5.0,second_out,0.0,0.0,0.0
+final step,5.0,leader_out,0.0,0.0,0.0
+final step,5.0,flip,0.0,0.0,0.0
+final step,5.0,gain,0.0,0.0,0.0
+final step,10.0,second_out,3.4,1.6,5.65
+final step,10.0,leader_out,0.65,0.1,1.35
+final step,10.0,flip,4.05,2.1,6.3
+final step,10.0,gain,0.2,-0.09,0.56
+final step,20.0,second_out,13.2,9.45,17.25
+final step,20.0,leader_out,3.4,1.85,5.2
+final step,20.0,flip,16.55,12.35,21.05
+final step,20.0,gain,0.8,0.17,1.48
+final step,30.0,second_out,18.75,14.9,22.65
+final step,30.0,leader_out,7.45,5.25,9.75
+final step,30.0,flip,26.1,21.6,30.65
+final step,30.0,gain,0.35,-0.47,1.2
+final step,50.0,second_out,34.85,31.2,38.8
+final step,50.0,leader_out,24.55,21.55,27.5
+final step,50.0,flip,58.35,54.75,61.85
+final step,50.0,gain,-3.49,-4.69,-2.31
+final step,100.0,second_out,37.85,33.85,42.15
+final step,100.0,leader_out,26.4,23.25,29.55
+final step,100.0,flip,59.65,55.6,63.55
+final step,100.0,gain,-2.13,-3.32,-0.95
+no final step,0.0,second_out,0.0,0.0,0.0
+no final step,0.0,leader_out,0.0,0.0,0.0
+no final step,0.0,flip,0.0,0.0,0.0
+no final step,0.0,gain,0.0,0.0,0.0
+no final step,1.0,second_out,0.0,0.0,0.0
+no final step,1.0,leader_out,0.0,0.0,0.0
+no final step,1.0,flip,0.0,0.0,0.0
+no final step,1.0,gain,0.0,0.0,0.0
+no final step,5.0,second_out,0.0,0.0,0.0
+no final step,5.0,leader_out,0.0,0.0,0.0
+no final step,5.0,flip,0.0,0.0,0.0
+no final step,5.0,gain,0.0,0.0,0.0
+no final step,10.0,second_out,2.35,0.85,4.2
+no final step,10.0,leader_out,0.15,0.0,0.4
+no final step,10.0,flip,2.5,1.0,4.4
+no final step,10.0,gain,0.24,-0.0,0.56
+no final step,20.0,second_out,11.7,7.95,15.95
+no final step,20.0,leader_out,2.05,0.45,4.0
+no final step,20.0,flip,13.75,9.5,18.15
+no final step,20.0,gain,0.75,0.12,1.44
+no final step,30.0,second_out,20.6,15.45,25.95
+no final step,30.0,leader_out,3.35,1.15,6.1
+no final step,30.0,flip,23.95,18.35,29.8
+no final step,30.0,gain,1.61,0.68,2.61
+no final step,50.0,second_out,31.3,25.4,37.05
+no final step,50.0,leader_out,9.2,5.75,13.1
+no final step,50.0,flip,40.05,33.7,46.8
+no final step,50.0,gain,1.53,0.25,2.86
+no final step,100.0,second_out,38.25,32.3,44.15
+no final step,100.0,leader_out,17.8,13.3,22.65
+no final step,100.0,flip,54.15,47.6,60.55
+no final step,100.0,gain,0.99,-0.41,2.4

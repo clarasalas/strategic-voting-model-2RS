@@ -85,7 +85,7 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
   <p class="subtitle">In a two-round election only two candidates reach the runoff. This model follows voters who read the
     polls before the first round and may leave their favourite, so that someone they accept gets through.</p>
   <p class="wip"><strong>Work in progress.</strong> Everything here is simulated. Nothing has been compared with a real election yet.</p>
-  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#balance">Leavers and followers</a><a href="#together">Voters together</a><a href="#mix">Why a mix works</a><a href="#status">Where it stands</a>
+  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#balance">Leavers and followers</a><a href="#together">Voters together</a><a href="#mix">Why a mix works</a><a href="#regimes">Map</a><a href="#status">Where it stands</a>
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS">Code on GitHub</a></nav>
 </header>
 
@@ -182,6 +182,16 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
     everyone had voted for their favourite. With polls right on average, followers alone do at least as well as the mix.</p>
 </section>
 
+<section id="regimes">
+  <h2>How many leavers are too many depends on the polls and on the followers</h2>
+  <p>Every combination of leavers and followers. Blue: voters do better together than if everyone had voted for their favourite. Orange: they do worse. The
+    black line separates the two. Without followers, it is crossed at about 49% of leavers with good polls and 33% when the 2nd is overstated by 4 points.</p>
+  <div class="scroll"><img src="regimes.svg" width="920" height="640" style="width:100%;max-width:920px;min-width:680px;height:auto;margin-top:12px" alt="Six maps, leavers against followers, for three kinds of polls. Top: voters gain when leavers are few or matched by followers, and lose when leavers are many; the losing region is much larger when the 2nd is overstated by 4 points. Bottom: the result is stable where voters gain and becomes unpredictable where they lose."></div>
+  <p class="caption">Maps: 400 races, 8 replays each, so the line is approximate. The two percentages come from 1,600 other races (95% intervals 46 to 53 and
+    27 to 40). The orange scale is stretched: losses reach about 10%, gains almost 40%. Bottom row: how often two replays of the same race give the
+    same two finalists. Where voters lose, the result also depends more on chance.</p>
+</section>
+
 <section id="status">
   <h2>Where it stands</h2>
   <p>The model is studied one step at a time. Each configuration adds one thing to the one before.</p>
@@ -200,8 +210,9 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_2_3.md">CONFIG_2_3.md</a>,
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_4_5.md">CONFIG_4_5.md</a>,
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_6.md">CONFIG_6.md</a>,
-    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/LEAVERS_FOLLOWERS.md">LEAVERS_FOLLOWERS.md</a> and
-    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/JOINT_PERFORMANCE.md">JOINT_PERFORMANCE.md</a>.</p>
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/LEAVERS_FOLLOWERS.md">LEAVERS_FOLLOWERS.md</a>,
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/JOINT_PERFORMANCE.md">JOINT_PERFORMANCE.md</a> and
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/REGIMES.md">REGIMES.md</a>.</p>
 </section>
 
 <footer>

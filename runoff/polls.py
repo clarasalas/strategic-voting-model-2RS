@@ -5,10 +5,13 @@ A Poll turns voters' true intentions into what is published. Kinds:
   lagged    the true shares `lag` periods earlier.
   noisy     a fresh sample of `n` voters each period.
   biased    `b` points added, all campaign, to the candidate who starts 2nd.
+  understated  `b` points removed, all campaign, from the candidate who starts 3rd.
   boosted   `b` points added, in polls 10 to 12 only, to the candidate who starts 3rd.
   tilted    voters weighted by exp(beta x), beta set so that the side right of 0 weighs `b` points too much
             (too little if b < 0). The bias follows the voters. With n > 0, sampling noise is added.
-Adding points: the others are scaled down in proportion, so the poll still sums to 100.
+Any kind can carry sampling noise (n > 0). `frozen`: every poll describes the starting intentions, so voters
+never see how others react (no feedback); errors and noise still apply.
+Adding points: the others are scaled in proportion, so the poll still sums to 100.
 """
 from __future__ import annotations
 
@@ -51,20 +54,24 @@ class Poll:
     n: int = 0
     lag: int = 0
     b: float = 0.0
+    frozen: bool = False
 
     def prepare(self, scenario):
         """What stays fixed over a campaign: the candidate concerned, or the voters' weights."""
         if self.kind == "tilted":
             return tilt(scenario.voters, self.b)
         start = np.argsort(-scenario.shares(scenario.favourite), kind="stable")
-        return {"biased": start[1], "boosted": start[2]}.get(self.kind)
+        return {"biased": start[1], "boosted": start[2], "understated": start[2]}.get(self.kind)
 
     def publish(self, history, votes, t, draws, fixed):
-        true = history[t]
+        true = history[0 if self.frozen else t]
         if self.kind == "lagged":
             return history[max(t - self.lag, 0)]
         if self.kind == "biased" or (self.kind == "boosted" and t in BOOST):
-            return add_points(true, fixed, self.b)
+            true = add_points(true, fixed, self.b)
+        if self.kind == "understated":
+            # never below 0; the candidate may have fallen since the start
+            true = add_points(true, fixed, -min(self.b, true[fixed]))
         if self.kind == "tilted":
             true = 100 * np.bincount(votes, weights=fixed, minlength=len(true))
         return sample(true, draws.respondents[t, :self.n]) if self.n else true

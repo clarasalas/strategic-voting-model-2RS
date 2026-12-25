@@ -18,12 +18,13 @@ class Draws:
     commitment: np.ndarray     # (periods, voters)
     leaver: np.ndarray         # (voters,)
     respondents: np.ndarray    # (periods + 1, poll size)
+    follower: np.ndarray       # (voters,), drawn last so that earlier results are unchanged
 
     @classmethod
     def from_seed(cls, seed, n_voters=2000, poll_size=1000, periods=PERIODS):
         rng = np.random.default_rng(seed)
         return cls(rng.random((periods, n_voters)), rng.random((periods, n_voters)),
-                   rng.random(n_voters), rng.random((periods + 1, poll_size)))
+                   rng.random(n_voters), rng.random((periods + 1, poll_size)), rng.random(n_voters))
 
 
 def publish(kind, history, t, draws=None, lag=1):
@@ -51,7 +52,8 @@ class Campaign:
 
 
 def campaign(scenario, reading, rule, draws, poll="exact", rate=0.1, commit=0.5,
-             commit_strategic=1.0, leaver_share=1.0, lag=1, destination="contention", final_step=True):
+             commit_strategic=1.0, leaver_share=1.0, lag=1, destination="contention", final_step=True,
+             follower_share=0.0):
     """`poll`: "exact", "lagged", "noisy", or a runoff.polls.Poll. 20 periods; each uncommitted voter decides with probability `rate`, then commits with
     probability `commit` (times `commit_strategic` if not voting for their favourite). Voters
     still uncommitted after the final poll decide once more, all together, unless final_step is False."""
@@ -59,6 +61,7 @@ def campaign(scenario, reading, rule, draws, poll="exact", rate=0.1, commit=0.5,
     votes = f.copy()
     free = np.ones(len(f), bool)
     leaver = draws.leaver < leaver_share
+    follower = draws.follower < follower_share if follower_share else None
     history, polls, uncommitted, returns = [scenario.shares(votes)], [], [], 0.0
     if not isinstance(poll, str):
         fixed = poll.prepare(scenario)
@@ -67,7 +70,7 @@ def campaign(scenario, reading, rule, draws, poll="exact", rate=0.1, commit=0.5,
         nonlocal returns
         polls.append(publish(poll, history, t, draws, lag) if isinstance(poll, str)
                      else poll.publish(history, votes, t, draws, fixed))
-        new = decide(rule, scenario, reading(polls[-1]), votes, leaver, destination)
+        new = decide(rule, scenario, reading(polls[-1]), votes, leaver, destination, follower)
         returns += 100 * (who & (votes != f) & (new == f)).mean()
         votes[who] = new[who]
 

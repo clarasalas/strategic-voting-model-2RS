@@ -1,6 +1,7 @@
 import numpy as np
 
-from runoff.perception import Margin
+from runoff.decisions import decide
+from runoff.perception import Margin, Rank
 from runoff.polls import Poll, add_points, tilt
 from runoff.scenarios import draw_scenarios
 from runoff.simulate import Draws, campaign
@@ -55,3 +56,33 @@ def test_returns():
     d = Draws.from_seed(2)
     assert all(campaign(s, Margin(3), "sincere", d, Poll("noisy", n=500)).returns == 0 for s in S)
     assert sum(campaign(s, Margin(3), "rechecking", d, Poll("noisy", n=500)).returns for s in S) > 0
+
+
+def test_understated_3rd_and_frozen_polls():
+    for s in S:
+        third = np.argsort(-s.start, kind="stable")[2]
+        c = campaign(s, Margin(3), "leaving", Draws.from_seed(0), Poll("understated", b=2))
+        assert np.allclose(c.polls[:, third], np.maximum(c.history[:, third] - 2, 0))
+        assert np.allclose(c.polls.sum(axis=1), 100)
+        c = campaign(s, Margin(3), "leaving", Draws.from_seed(0), Poll(frozen=True))
+        assert np.allclose(c.polls, c.history[0])
+
+
+def test_followers_go_to_a_safe_acceptable_candidate_only():
+    d = Draws.from_seed(5)
+    moved = 0
+    for s in S:
+        view = Margin(3)(s.start)
+        everyone = np.ones(len(s.favourite), bool)
+        plain = decide("rechecking", s, view, s.favourite)
+        new = decide("rechecking", s, view, s.favourite, follower=everyone)
+        target = s.best_acceptable(view.safe)
+        goes = ~view.safe[s.favourite] & (target >= 0)
+        assert np.array_equal(new[goes], target[goes]) and np.array_equal(new[~goes], plain[~goes])
+        assert s.acceptable[np.arange(len(new)), new].all()
+        moved += goes.sum()
+        same = decide("rechecking", s, Rank(3)(s.start), s.favourite, follower=everyone)     # nobody is safe under rank
+        assert np.array_equal(same, decide("rechecking", s, Rank(3)(s.start), s.favourite))
+        assert np.array_equal(campaign(s, Margin(3), "leaving", d, follower_share=0.0).votes,
+                              campaign(s, Margin(3), "leaving", d).votes)
+    assert moved > 0

@@ -190,7 +190,7 @@ def test_mirrored_line_up_gives_mirrored_shares(scenarios, draws):
         m = Scenario(s.start[::-1], -s.positions[::-1], s.valences[::-1], s.voters, s.tolerance,
                      s.case, s.fragmented)
         flip = Draws(draws.opportunity[:, ::-1], draws.commitment[:, ::-1], draws.leaver[::-1],
-                     draws.respondents)
+                     draws.respondents, draws.follower[::-1])
         for rule in ("desertion", "rechecking", "leaving"):
             a = campaign(s, Margin(3), rule, draws).outcome
             b = campaign(m, Margin(3), rule, flip).outcome

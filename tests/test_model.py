@@ -208,3 +208,14 @@ def test_every_vote_is_acceptable_and_sincere_votes_are_favourites(scenarios, dr
         for r in READINGS:
             for rule in ("desertion", "rechecking", "leaving"):
                 assert outcomes(s, campaign(s, r, rule, draws, "noisy").votes)["acceptable_vote"] == 100
+
+
+def test_final_step_can_be_switched_off():
+    s = draw_scenarios(1, seed=3)[2]
+    draws = Draws.from_seed(0)
+    on = campaign(s, Margin(3), "leaving", draws)
+    off = campaign(s, Margin(3), "leaving", draws, final_step=False)
+    assert np.array_equal(on.history, off.history)          # same campaign, different ending
+    assert np.allclose(off.outcome, off.history[-1])
+    moved = on.votes != off.votes
+    assert moved.mean() <= on.uncommitted[-1] + 1e-12       # only the uncommitted can move

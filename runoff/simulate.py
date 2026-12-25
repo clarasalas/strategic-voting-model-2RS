@@ -50,10 +50,10 @@ class Campaign:
 
 
 def campaign(scenario, reading, rule, draws, poll="exact", rate=0.1, commit=0.5,
-             commit_strategic=1.0, leaver_share=1.0, lag=1, destination="contention"):
+             commit_strategic=1.0, leaver_share=1.0, lag=1, destination="contention", final_step=True):
     """20 periods; each uncommitted voter decides with probability `rate`, then commits with
     probability `commit` (times `commit_strategic` if not voting for their favourite). Voters
-    still uncommitted after the final poll decide once more, all together."""
+    still uncommitted after the final poll decide once more, all together, unless final_step is False."""
     f = scenario.favourite
     votes = f.copy()
     free = np.ones(len(f), bool)
@@ -73,7 +73,10 @@ def campaign(scenario, reading, rule, draws, poll="exact", rate=0.1, commit=0.5,
         free &= ~(deciding & (draws.commitment[t] < chance))
         history.append(scenario.shares(votes))
         uncommitted.append(free.mean())
+    before = votes.copy()
     step(free, periods)
+    if not final_step:
+        votes = before
     return Campaign(votes, np.array(history), np.array(polls), scenario.shares(votes),
                     np.array(uncommitted))
 

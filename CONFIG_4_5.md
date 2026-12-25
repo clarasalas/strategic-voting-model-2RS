@@ -23,7 +23,7 @@ Numbers: margin, 3 points. Probability gives the same picture.
 
 - **The 2nd is the one exposed.** Case A, 20% of leavers: the 2nd misses the runoff in 13.2% of campaigns (9.5 to 17.3),
   and in 32% when it starts 4-6 points above the 3rd; never when the gap exceeds 8 points. The rule S looked at the
-  leader only. To be confirmed on new scenarios.
+  leader only. **Confirmed on new scenarios, see below.**
 - **The effect is not linear.** Up to 30% of leavers the average share of voters with an acceptable finalist stays above
   sincere voting in every case; at 50% it is below in every case (-0.4 to -3.5 points).
 - **The average loss comes from the final step.** With everyone a leaver, commitment alone changes little; adding the final step
@@ -33,6 +33,21 @@ Numbers: margin, 3 points. Probability gives the same picture.
 
 - **In case A at realistic shares the final step matters little** (not so in B-D when r < 1, see H5): 20% of leavers, the 2nd misses the runoff in 11.7% of
   campaigns without it, against 13.2% with it.
+
+## Confirmation: the 2nd is the one exposed
+
+`experiments/confirm_second.py`, 400 new case A scenarios, 10 new seeds, 20% of leavers, rules fixed beforehand. All met.
+
+| | tau = 0.4 | tau = 0.2 |
+|---|---|---|
+| The 2nd misses the runoff | 10.5% [8.1, 13.0] | 6.9% [5.0, 8.9] |
+| The leader misses it | 3.9% [2.6, 5.2] | 2.2% [1.2, 3.4] |
+| Difference | 6.6 [4.0, 9.3] | 4.7 [2.6, 7.0] |
+| The 2nd, starting 4-6 points above the 3rd | 24.7% | 18.3% |
+| 6-8 points | 6.1% | 0.3% |
+| Over 8 points | 0.3% | 0% |
+
+With r = 0.2 the 2nd misses it in 8.7% (tau 0.4) and 6.1% (tau 0.2). The first estimate (13.2%) was a little high.
 
 ## Limits
 

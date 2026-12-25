@@ -13,6 +13,12 @@ Numbers: margin, 3 points. Probability gives the same picture.
 - **S not met.** With 20% of leavers in case A the leader misses the runoff in 3.4% of campaigns (95% interval 1.9 to
   5.2), under the 5% fixed beforehand.
 
+- **H5 supported** (`experiments/h5.py`, 800 new scenarios; wording as recalled by the author, missing from the document):
+  the final step changes the result more when strategic voters commit later. Campaigns where it changes the pair,
+  r = 1 against r = 0.2: re-checking 4 and 18%; leaving, 20% of leavers, 14 and 40%; everyone a leaver, 48 and 58%.
+  All three differences have 95% intervals above 0. With 20% of leavers the rise is in cases B-D, not in A (7% at both).
+  Part of it is expected from the rules: a lower r leaves more voters uncommitted (35% to 40-46% with 20% of leavers).
+
 ## Exploratory
 
 - **The 2nd is the one exposed.** Case A, 20% of leavers: the 2nd misses the runoff in 13.2% of campaigns (9.5 to 17.3),
@@ -25,10 +31,9 @@ Numbers: margin, 3 points. Probability gives the same picture.
 - **But it is not the only danger.** With full commitment (h = 1) or faster decisions (rate 0.5 or 1), few or no voters
   are left for the final step and the leader misses the runoff more often in case A (43-72%).
 
-- **At realistic shares the final step matters little:** case A, 20% of leavers, the 2nd misses the runoff in 11.7% of
+- **In case A at realistic shares the final step matters little** (not so in B-D when r < 1, see H5): 20% of leavers, the 2nd misses the runoff in 11.7% of
   campaigns without it, against 13.2% with it.
 
 ## Limits
 
-One campaign setting varied at a time, not the full grid. "Leavers" are a share of all voters, drawn at random. H5 is cited in the
-document but not stated in the text consulted, so it is not tested. Exact polls: configuration 6 relaxes this.
+One campaign setting varied at a time, not the full grid. "Leavers" are a share of all voters, drawn at random. Exact polls: configuration 6 relaxes this.

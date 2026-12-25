@@ -28,7 +28,25 @@ better than sincere voting, 100 = the best possible pair (an upper bound), below
 - Under rank, performance hardly depends on the poll error (31.7 to 32.7), and it stays above the 20/20 mix. But it harms more often: 15-16% of
   elections end with fewer voters served than under sincere voting, against 5-13% with the mix.
 
+## Why the mix works
+
+`experiments/why_mix.py`, 1,200 other new scenarios, 1,380,000 campaigns, rules fixed beforehand; table in `results/why_mix.csv`.
+
+- **W1, W2: only when polls are wrong.** Against 40% of followers alone, the mix does 4 to 11 points better with each of the four errors, and also
+  at the same share of votes moved. With polls right on average, followers alone do better (3.1 and 4.4 points). Against leavers alone the mix is better
+  everywhere (19 to 32 points at 40%).
+- **W3: it does not matter who does what.** The same 20% of voters doing both do as well as different voters (differences of 0.1 to 0.5 points; the
+  interval is above 0 for two polls of five, and for none at 50%).
+- **W4: it matters that not everybody does it.** 30 or 50% of each does 23 to 24 points better than everyone doing both, with all five polls.
+
+So: not "different people", but two behaviours that correct each other, held by some voters while many stay put.
+
+Exploratory:
+- **Leaving has a tipping point.** Up to 20% of leavers alone voters still gain; from 60% they lose with every kind of poll (-10 to -14%), and at 40%
+  with three of the four errors.
+- **Followers alone are the safe option.** With good polls performance rises to 35% and only 2% of elections do harm. With wrong polls they
+  prevent harm but hardly raise performance.
+
 ## Limits
 
-Averages over simulated races in equal numbers per case, not over real elections. Every served voter counts the same. Why the mix does better is not
-isolated: it may be complementarity or simply more voters moving to useful places.
+Averages over simulated races in equal numbers per case, not over real elections. Every served voter counts the same.

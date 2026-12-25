@@ -85,7 +85,7 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
   <p class="subtitle">In a two-round election only two candidates reach the runoff. This model follows voters who read the
     polls before the first round and may leave their favourite, so that someone they accept gets through.</p>
   <p class="wip"><strong>Work in progress.</strong> Everything here is simulated. Nothing has been compared with a real election yet.</p>
-  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#balance">Leavers and followers</a><a href="#together">Voters together</a><a href="#status">Where it stands</a>
+  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#balance">Leavers and followers</a><a href="#together">Voters together</a><a href="#mix">Why a mix works</a><a href="#status">Where it stands</a>
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS">Code on GitHub</a></nav>
 </header>
 
@@ -165,12 +165,21 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
 </section>
 
 <section id="together">
-  <h2>Together, voters get about a quarter of what they could, and more when they do not all behave alike</h2>
+  <h2>Together, voters get about a quarter of what they could</h2>
   <p>The best possible runoff would leave more voters with a candidate they accept than sincere voting does. How much of that possible gain do
     voters obtain? 0% is no better than sincere voting, 100% is the best possible, which nobody could be expected to organise.</p>
   <div class="scroll"><img src="joint_performance.svg" width="860" height="430" style="width:100%;max-width:860px;min-width:640px;height:auto;margin-top:12px" alt="Dot chart of the part of the possible gain obtained, for five kinds of polls. With polls right on average: 24% with neither leavers nor followers, 23% with leavers, 28% with followers, 29% with both, 33% when everyone reads only the top three. When the 2nd is overstated by 4 points: 13, 7, 14, 22 and 32%."></div>
-  <p class="caption">300 new scenarios per case, 10 campaigns each, 1,000 people per poll; bars: 95% intervals. A mix of leavers and followers beats either alone with every kind of poll.
+  <p class="caption">300 new scenarios per case, 10 campaigns each, 1,000 people per poll; bars: 95% intervals. 20% of each does better than 20% of either alone, with every kind of poll.
     Reading only the top three does best on average, but it leaves fewer voters satisfied than sincere voting in 15 to 16% of elections, against 5 to 13% with the mix.</p>
+</section>
+
+<section id="mix">
+  <h2>Leaving and following correct each other, as long as not everyone does it</h2>
+  <p>Leaving takes votes away from safe candidates; following brings some back. When polls are wrong, both together do better than either alone, even
+    with as many votes moved. It does not matter whether the same voters do both. It matters that many voters stay put: when everyone does both, most of the gain is lost.</p>
+  <div class="scroll"><img src="why_mix.svg" width="900" height="370" style="width:100%;max-width:900px;min-width:660px;height:auto;margin-top:12px" alt="Three line charts of the part of the possible gain obtained, by share of voters. Leavers only: falls below zero at between a quarter and half of voters, sooner when polls are wrong. Followers only: rises to 35% with good polls, stays flat near 21 or 12% with wrong ones. Both: highest at 30 to 50% of each, then falls sharply to 100%."></div>
+  <p class="caption">300 other new scenarios per case, 10 campaigns each, 1,000 people per poll; shaded: 95% intervals. Below 0, voters do worse together than if
+    everyone had voted for their favourite. With polls right on average, followers alone do at least as well as the mix.</p>
 </section>
 
 <section id="status">

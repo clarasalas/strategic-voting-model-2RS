@@ -4,7 +4,7 @@
 the five polls of leavers_followers.py. Joint performance as in confirm_joint.py. The mix is 20% leavers and 20% followers, drawn
 independently (4% of voters are both; a voter never does both at once, since one needs a safe favourite and the other does not).
 
-Fixed before running (26 Dec 2026). 95% bootstrap intervals over scenarios, within cases. "Holds" = for all five polls.
+Fixed before running (25 Dec 2026). 95% bootstrap intervals over scenarios, within cases. "Holds" = for all five polls.
   W1. Not just more strategic voters: the mix does better than 40% of leavers alone and than 40% of followers alone. Above 0.
   W2. Not just more votes moved: the mix does better than leavers alone, and than followers alone, at the same share of voters
       away from their favourite, read on the curve of each behaviour alone (shares 0 to 100%, linear between points). Above 0.

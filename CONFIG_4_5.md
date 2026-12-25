@@ -49,6 +49,21 @@ Numbers: margin, 3 points. Probability gives the same picture.
 
 With r = 0.2 the 2nd misses it in 8.7% (tau 0.4) and 6.1% (tau 0.2). The first estimate (13.2%) was a little high.
 
+## Does it depend on the settings?
+
+`experiments/robust_second.py`: 200 new case A scenarios per context, 20% of leavers, one setting changed at a time,
+rule fixed beforehand (the 2nd misses the runoff more often than the leader, 95% interval of the difference above 0).
+Tables: `results/robust_second*.csv`.
+
+- **Holds in 15 of 19 settings:** the reference, margins of 4, 6 and 8 points, probability, faster decisions, h = 1, 6, 8 and 12
+  candidates, other spreads, random placement.
+- **Not established in 4:** margin 2, rate 0.05, h = 0.1 and h = 0.25. The 2nd is still higher in each, but the interval
+  includes 0. In the last three more voters are left for the final step, which also exposes the leader.
+- **Control added afterwards, with no leavers** (`experiments/robust_second_control.py`): in all 19 settings, leaving raises the 2nd's
+  risk (by 5 to 17 points) and the leader's (by 2 to 8), every interval above 0.
+- The expectation that a wider margin would protect a 2nd with a small lead was wrong. At 6 and 8 points desertion
+  alone already knocks out the 2nd in 12 and 21% of campaigns; leaving adds to it.
+
 ## Limits
 
 One campaign setting varied at a time, not the full grid. "Leavers" are a share of all voters, drawn at random. Exact polls: configuration 6 relaxes this.

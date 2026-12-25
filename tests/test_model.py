@@ -219,3 +219,8 @@ def test_final_step_can_be_switched_off():
     assert np.allclose(off.outcome, off.history[-1])
     moved = on.votes != off.votes
     assert moved.mean() <= on.uncommitted[-1] + 1e-12       # only the uncommitted can move
+
+
+def test_impossible_placement_is_refused():
+    with pytest.raises(ValueError):
+        draw_scenarios(1, seed=0, n_candidates=6)

@@ -113,6 +113,8 @@ def draw_scenarios(per_case, seed, n_candidates=10, spread=0.4, tolerance=0.4, n
     Shares: flat Dirichlet, every share >= min_share. Order on the axis: random, except that
     the `n_apart` largest candidates are never neighbours.
     """
+    if n_apart >= 2 and n_candidates < 2 * n_apart - 1:
+        raise ValueError(f"{n_candidates} candidates cannot keep the {n_apart} largest apart")
     rng = np.random.default_rng(seed)
     voters = voter_positions(n_voters, spread)
     found = {c: [] for c in CASES}

@@ -1,7 +1,8 @@
 """Does "the 2nd is the one exposed" depend on the settings? One setting changed at a time.
 
 Reference: case A, 20% of voters willing to leave, margin 3, exact polls, tau = 0.4, campaign with rate 0.1,
-h = 0.5, r = 1, final step, 10 candidates, spread 0.4, the four largest never neighbours. 200 new case A scenarios
+h = 0.5, r = 1, final step, 10 candidates, spread 0.4, the four largest never neighbours
+(three with 6 candidates, where four cannot be kept apart). 200 new case A scenarios
 per electoral context, 10 seeds. This does not show how settings combine: that is the sensitivity analysis.
 
 Fixed before running (25 Dec 2026): the claim holds at a setting if the 2nd misses the runoff more often than the
@@ -32,7 +33,7 @@ BEHAVIOUR += [(f"margin {d}", Margin(d), {}) for d in (2, 4, 6, 8)]
 BEHAVIOUR += [(f"probability {d}", P(d), {}) for d in (3, 6)]
 BEHAVIOUR += [(f"rate {v}", Margin(3), dict(rate=v)) for v in (0.05, 0.2, 0.5)]
 BEHAVIOUR += [(f"h {v}", Margin(3), dict(commit=v)) for v in (0.1, 0.25, 1)]
-CONTEXT = {"reference": {}, "6 candidates": dict(n_candidates=6), "8 candidates": dict(n_candidates=8),
+CONTEXT = {"reference": {}, "6 candidates": dict(n_candidates=6, n_apart=3), "8 candidates": dict(n_candidates=8),
            "12 candidates": dict(n_candidates=12), "spread 0.3": dict(spread=0.3), "spread 0.5": dict(spread=0.5),
            "random placement": dict(n_apart=0)}
 

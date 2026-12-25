@@ -85,7 +85,7 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
   <p class="subtitle">In a two-round election only two candidates reach the runoff. This model follows voters who read the
     polls before the first round and may leave their favourite, so that someone they accept gets through.</p>
   <p class="wip"><strong>Work in progress.</strong> Everything here is simulated. Nothing has been compared with a real election yet.</p>
-  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#status">Where it stands</a>
+  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#status">Where it stands</a>
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS">Code on GitHub</a></nav>
 </header>
 
@@ -111,7 +111,7 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
 
 <section id="results">
   <h2>In the model, most strategic votes are wasted</h2>
-  <p>These results are for desertion only, with exact polls. A move is judged after the fact, by groups: send everyone who
+  <p>These first results are for desertion only, with exact polls. A move is judged after the fact, by groups: send everyone who
     moved to the same candidate back to their favourite, and see whether the runoff would have been worse for them.</p>
   <div class="controls" id="controls"></div>
   <div class="key"><span><i style="background:var(--hit)"></i>Needed, and it worked</span><span><i style="background:var(--wasted)"></i>Wasted: not needed, or did not help</span><span><i style="background:var(--miss)"></i>Missed: stayed, but moving together would have worked</span></div>
@@ -129,21 +129,33 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
   </div>
 </section>
 
+<section id="leaving">
+  <h2>If every supporter of a safe candidate feels free to leave, that candidate can lose</h2>
+  <p>A voter whose favourite looks safe may help a second acceptable candidate instead. If all of them do it, the favourite
+    can miss the runoff, even when the race started with two clear leaders.</p>
+  <div class="scroll"><table class="num" id="behaviour"></table></div>
+  <p class="caption">200 scenarios per case, 10 simulated campaigns each, 3-point margin, exact polls. The change is in the share of
+    voters with an acceptable candidate in the runoff, against sincere voting. Every voter is a possible leaver here: an extreme
+    case, to show the mechanism. When
+    voters move a few at a time without committing, the leader still misses the runoff in 11 to 27% of runs, but the average change is positive.</p>
+</section>
+
 <section id="status">
   <h2>Where it stands</h2>
   <p>The model is studied one step at a time. Each configuration adds one thing to the one before.</p>
   <ol class="steps">
     <li class="done"><span class="s">Done</span><span><strong>0. Sincere voting.</strong> The reference: nobody reacts to polls.</span></li>
     <li class="done"><span class="s">Done</span><span><strong>1. Desertion</strong> under each reading. The results above.</span></li>
-    <li class="next"><span class="s">Next</span><span><strong>2. Re-checking.</strong> Does the race still settle when deserters keep checking the polls?</span></li>
-    <li><span class="s">To do</span><span><strong>3. Leaving.</strong> What happens when supporters of a safe candidate move?</span></li>
-    <li><span class="s">To do</span><span><strong>4. The campaign.</strong> Voters decide little by little, and some commit early.</span></li>
+    <li class="done"><span class="s">Done</span><span><strong>2. Re-checking.</strong> Votes often never settle, but the runoff ends up much the same as under desertion.</span></li>
+    <li class="done"><span class="s">Done</span><span><strong>3. Leaving</strong> by every supporter of a safe candidate. The results above.</span></li>
+    <li class="next"><span class="s">Next</span><span><strong>4. The campaign.</strong> Voters decide little by little, and some commit early.</span></li>
     <li><span class="s">To do</span><span><strong>5. A share of leavers</strong> instead of everyone.</span></li>
     <li><span class="s">To do</span><span><strong>6. Imperfect polls.</strong> Late, noisy or biased.</span></li>
     <li><span class="s">To do</span><span><strong>7. The full context.</strong> More candidates, other electorates, sensitivity and robustness.</span></li>
   </ol>
-  <p class="caption">The code for steps 2 to 5 already exists; the runs do not. Results and their decision rules are written up in
-    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_1.md">CONFIG_1.md</a>.</p>
+  <p class="caption">The results and the rules fixed before each run are written up in
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_1.md">CONFIG_1.md</a> and
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_2_3.md">CONFIG_2_3.md</a>.</p>
 </section>
 
 <footer>
@@ -207,6 +219,10 @@ $("chart").addEventListener("pointermove", e => {
 });
 $("chart").addEventListener("pointerleave", () => tip.classList.remove("show"));
 controls(); draw();
+
+const sign = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1), B = D.behaviour;
+$("behaviour").innerHTML = "<thead><tr><th>Case</th><th>Leader misses the runoff: desertion</th><th>With leaving</th><th>Change, points: desertion</th><th>With leaving</th></tr></thead><tbody>" +
+  Object.entries(CASES).map(([c, [n]]) => `<tr><td>${n}</td><td>${B.desertion[c].out.toFixed(1)}%</td><td>${B.leaving[c].out.toFixed(1)}%</td><td>${sign(B.desertion[c].gain)}</td><td>${sign(B.leaving[c].gain)}</td></tr>`).join("") + "</tbody>";
 
 const rk = get("rank", 3).C, mg = get("margin", 3, "contention"), sf = get("margin", 3, "can_qualify"), share = r => { const a = ["B", "C", "D"]; const w = a.reduce((s, c) => s + r[c].wasted, 0); return Math.round(100 * w / (w + a.reduce((s, c) => s + r[c].hit, 0))); };
 $("f1").textContent = `With three candidates for two places, voters who only see the top three make many needed moves (${rk.hit}% of voters) but far more wasted ones (${rk.wasted}%). Voters who see a 3-point margin waste less (${mg.C.wasted}%) and miss more (${mg.C.miss}% against ${rk.miss}%).`;

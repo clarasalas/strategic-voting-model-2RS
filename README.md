@@ -14,6 +14,7 @@ It follows the frozen model of the master's thesis,
 | `experiments/` | One script per experiment. Each states its question and its decision rules at the top |
 | `results/` | Summary tables. Raw runs go to `results/raw/`, which is not committed: they regenerate from seeds |
 | `page/` | Builds the project page, `docs/index.html`: run `python page/build.py` after new results |
+| `figures/` | One script per paper figure, with its PDF and PNG |
 | `tests/` | The rules, and the properties derived in the protocol |
 
 ```bash

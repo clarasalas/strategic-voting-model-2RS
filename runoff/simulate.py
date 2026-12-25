@@ -47,22 +47,28 @@ class Campaign:
     polls: np.ndarray          # published polls P(0)..P(20)
     outcome: np.ndarray        # shares after the final step
     uncommitted: np.ndarray    # share of voters uncommitted after each period
+    returns: float             # moves back to the favourite, per 100 voters, over the campaign
 
 
 def campaign(scenario, reading, rule, draws, poll="exact", rate=0.1, commit=0.5,
              commit_strategic=1.0, leaver_share=1.0, lag=1, destination="contention", final_step=True):
-    """20 periods; each uncommitted voter decides with probability `rate`, then commits with
+    """`poll`: "exact", "lagged", "noisy", or a runoff.polls.Poll. 20 periods; each uncommitted voter decides with probability `rate`, then commits with
     probability `commit` (times `commit_strategic` if not voting for their favourite). Voters
     still uncommitted after the final poll decide once more, all together, unless final_step is False."""
     f = scenario.favourite
     votes = f.copy()
     free = np.ones(len(f), bool)
     leaver = draws.leaver < leaver_share
-    history, polls, uncommitted = [scenario.shares(votes)], [], []
+    history, polls, uncommitted, returns = [scenario.shares(votes)], [], [], 0.0
+    if not isinstance(poll, str):
+        fixed = poll.prepare(scenario)
 
     def step(who, t):
-        polls.append(publish(poll, history, t, draws, lag))
+        nonlocal returns
+        polls.append(publish(poll, history, t, draws, lag) if isinstance(poll, str)
+                     else poll.publish(history, votes, t, draws, fixed))
         new = decide(rule, scenario, reading(polls[-1]), votes, leaver, destination)
+        returns += 100 * (who & (votes != f) & (new == f)).mean()
         votes[who] = new[who]
 
     periods = len(draws.opportunity)
@@ -78,7 +84,7 @@ def campaign(scenario, reading, rule, draws, poll="exact", rate=0.1, commit=0.5,
     if not final_step:
         votes = before
     return Campaign(votes, np.array(history), np.array(polls), scenario.shares(votes),
-                    np.array(uncommitted))
+                    np.array(uncommitted), returns)
 
 
 def settle(scenario, reading, rule, rate=1.0, seed=0, leaver_share=1.0, max_rounds=500,

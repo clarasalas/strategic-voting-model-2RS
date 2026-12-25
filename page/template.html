@@ -85,7 +85,7 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
   <p class="subtitle">In a two-round election only two candidates reach the runoff. This model follows voters who read the
     polls before the first round and may leave their favourite, so that someone they accept gets through.</p>
   <p class="wip"><strong>Work in progress.</strong> Everything here is simulated. Nothing has been compared with a real election yet.</p>
-  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#status">Where it stands</a>
+  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#balance">Leavers and followers</a><a href="#status">Where it stands</a>
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS">Code on GitHub</a></nav>
 </header>
 
@@ -155,6 +155,15 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
     campaign, a strong assumption. With ordinary sampling noise (1,000 people), leaving still raises the second’s risk in races with two clear leaders, by 8 points against 10 with exact polls.</p>
 </section>
 
+<section id="balance">
+  <h2>Voters who do the opposite can cancel the danger, if there are enough of them</h2>
+  <p>Some voters do the opposite: they join an acceptable candidate who looks safe. Here the polls also carry the usual sampling
+    noise. In close races, leaving only adds danger when the polls are wrong in the second’s favour, and followers undo it.</p>
+  <div class="scroll"><img src="leavers_followers.svg" width="960" height="350" style="width:100%;min-width:680px;height:auto;margin-top:12px" alt="Four line charts of how often the 2nd misses the runoff, by share of followers. When polls are right on average the lines for 0 to 30% of leavers overlap near 38%. When the 2nd is overstated by 4 points and 20% are willing to leave, the risk falls from 75% without followers to 22% with 20% of followers."></div>
+  <p class="caption">Close races only. 200 scenarios per case, 10 campaigns each, 1,000 people per poll, 3-point margin. Dashed line: neither leavers nor followers.
+    Against 20% of leavers, it takes between 10 and 20% of followers to come back to it in the three cases with wrong polls.</p>
+</section>
+
 <section id="status">
   <h2>Where it stands</h2>
   <p>The model is studied one step at a time. Each configuration adds one thing to the one before.</p>
@@ -171,8 +180,9 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
   <p class="caption">The results and the rules fixed before each run are written up in
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_1.md">CONFIG_1.md</a>,
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_2_3.md">CONFIG_2_3.md</a>,
-    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_4_5.md">CONFIG_4_5.md</a> and
-    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_6.md">CONFIG_6.md</a>.</p>
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_4_5.md">CONFIG_4_5.md</a>,
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_6.md">CONFIG_6.md</a> and
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/LEAVERS_FOLLOWERS.md">LEAVERS_FOLLOWERS.md</a>.</p>
 </section>
 
 <footer>

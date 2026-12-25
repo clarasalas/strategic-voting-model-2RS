@@ -85,7 +85,7 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
   <p class="subtitle">In a two-round election only two candidates reach the runoff. This model follows voters who read the
     polls before the first round and may leave their favourite, so that someone they accept gets through.</p>
   <p class="wip"><strong>Work in progress.</strong> Everything here is simulated. Nothing has been compared with a real election yet.</p>
-  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#balance">Leavers and followers</a><a href="#status">Where it stands</a>
+  <nav aria-label="On this page"><a href="#how">How it works</a><a href="#results">First results</a><a href="#leaving">Leaving a safe favourite</a><a href="#polls">When polls are wrong</a><a href="#balance">Leavers and followers</a><a href="#together">Voters together</a><a href="#status">Where it stands</a>
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS">Code on GitHub</a></nav>
 </header>
 
@@ -164,6 +164,15 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
     Against 20% of leavers, it takes between 10 and 20% of followers to come back to it in the three cases with wrong polls.</p>
 </section>
 
+<section id="together">
+  <h2>Together, voters get about a quarter of what they could, and more when they do not all behave alike</h2>
+  <p>The best possible runoff would leave more voters with a candidate they accept than sincere voting does. How much of that possible gain do
+    voters obtain? 0% is no better than sincere voting, 100% is the best possible, which nobody could be expected to organise.</p>
+  <div class="scroll"><img src="joint_performance.svg" width="860" height="430" style="width:100%;max-width:860px;min-width:640px;height:auto;margin-top:12px" alt="Dot chart of the part of the possible gain obtained, for five kinds of polls. With polls right on average: 24% with neither leavers nor followers, 23% with leavers, 28% with followers, 29% with both, 33% when everyone reads only the top three. When the 2nd is overstated by 4 points: 13, 7, 14, 22 and 32%."></div>
+  <p class="caption">300 new scenarios per case, 10 campaigns each, 1,000 people per poll; bars: 95% intervals. A mix of leavers and followers beats either alone with every kind of poll.
+    Reading only the top three does best on average, but it leaves fewer voters satisfied than sincere voting in 15 to 16% of elections, against 5 to 13% with the mix.</p>
+</section>
+
 <section id="status">
   <h2>Where it stands</h2>
   <p>The model is studied one step at a time. Each configuration adds one thing to the one before.</p>
@@ -181,8 +190,9 @@ footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--rule); fo
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_1.md">CONFIG_1.md</a>,
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_2_3.md">CONFIG_2_3.md</a>,
     <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_4_5.md">CONFIG_4_5.md</a>,
-    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_6.md">CONFIG_6.md</a> and
-    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/LEAVERS_FOLLOWERS.md">LEAVERS_FOLLOWERS.md</a>.</p>
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/CONFIG_6.md">CONFIG_6.md</a>,
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/LEAVERS_FOLLOWERS.md">LEAVERS_FOLLOWERS.md</a> and
+    <a href="https://github.com/clarasalas/strategic-voting-model-2RS/blob/main/JOINT_PERFORMANCE.md">JOINT_PERFORMANCE.md</a>.</p>
 </section>
 
 <footer>
